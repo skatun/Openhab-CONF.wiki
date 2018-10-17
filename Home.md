@@ -12,3 +12,5 @@ There might be several reason why you would like to have a smart home:
 2. Phillips Hue
 3. Xiamio
 
+## So lets start:
+[Initialization](Initialization)
